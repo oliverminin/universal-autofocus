@@ -24,7 +24,7 @@ Things I could not check are marked UNVERIFIED. Verify before relying on them.
 - oliverminin/universal-autofocus `main`: the single file `universal_autofocus_v1.py`, README, .gitignore,
   CLAUDE.md, this file.
 - wanglabq/universal-autofocus: private. Could not be read from claude.ai, so its contents are UNVERIFIED and it
-  is probably behind. Expect to reconcile it (step 3.4).
+  is probably behind. Expect to reconcile it (step 3.6).
 - oliverminin/AutoFocus: separate, shared with Nicholas, `main` last updated 2026-04-24. Not part of this plan.
 - The complete current code exists only on mrl-dvh-16 in `Desktop\autoscan-claw`. It has not been backed up or
   put in git yet. Nothing here has been done on mrl-dvh-16.
