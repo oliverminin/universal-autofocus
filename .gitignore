@@ -1,3 +1,16 @@
 __pycache__/
 *.pyc
 universal_autofocus_calibration.json
+
+# per-rig / machine-specific
+autofocus_calibration.json
+camera_config.ini
+camera_config.ini.bak
+
+# recorded data and run output
+stacks/
+runs.csv
+af_run_*
+scan_log.db
+SIM_TEST_DO_NOT_USE/
+poster_data_*/
