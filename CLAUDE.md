@@ -45,7 +45,8 @@ python universal_autofocus_v1.py demo      (simulator, no hardware)
 - `autofocus_gui.py`: control window.
 - `autofocus_v5_continuous.py`: previous algorithm. `autofocus.py`: oldest, still used by `auto_scan.py`.
 - `auto_scan.py`, `find_edge.py`, `scan_db.py`, `motor.py`: full XY scan.
-- `af_deepfocus/`: DeepFocus-style curve matching (`af_*`, `df_*`) and a small CNN (`ml_*`).
+- ML / DeepFocus-style work (`af_*`, `df_*`, `ml_*`) is kept SEPARATE from this repo, in its own folder and repo.
+  See ML_HANDOVER.md. Don't add it here.
 
 ## Status (as of early December 2026)
 - Universal autofocus: sharp 5/5 by eye on the real rig, about 11 s. First logged v2 run (2026-11-12):

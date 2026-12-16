@@ -17,3 +17,6 @@ poster_data_*/
 
 # vendor DLLs (Canon EDSDK, stage MCC6DLL): check licenses before ever committing
 *.dll
+
+# ML work lives in its own repo/folder
+af_deepfocus/

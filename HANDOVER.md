@@ -6,6 +6,10 @@ Things I could not check are marked UNVERIFIED. Verify before relying on them.
 
 ## 1. Target setup
 
+The machine-learning work (DeepFocus-style and CNN) is deliberately NOT part of this repo. It has its own handover,
+ML_HANDOVER.md, and its own folder and repo (`autofocus-ml`, proposed). This repo is only the universal autofocus,
+the rig code and the docs for them.
+
 ```
         laptop (edit, simulate, plan)                 mrl-dvh-16 (the rig: camera, claw, XY stage)
         Claude Code  <--- git --->  github.com/oliverminin/universal-autofocus  <--- git ---> Claude Code
