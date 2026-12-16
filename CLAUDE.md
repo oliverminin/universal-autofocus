@@ -3,6 +3,7 @@
 Autofocus for finding 2D material flakes: a stepper-motor "claw" turns the microscope's fine-focus knob
 while a Canon camera's live view is scored for sharpness. Written up from the claude.ai project on 2026-12-10.
 Check the code before trusting any detail here.
+Setup, git sync with both repos and the first-session steps are in HANDOVER.md.
 
 ## How to work with me
 - I'm Oliver. Plain, structured text. One step at a time when we're at the hardware.
